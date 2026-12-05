@@ -2097,6 +2097,7 @@ class Runtime extends EventEmitter {
      */
     stopAll () {
         // Emit stop event to allow blocks to clean up any state.
+        this.startHats('event_whenstopclicked');
         this.emit(Runtime.PROJECT_STOP_ALL);
 
         // Dispose all clones.
