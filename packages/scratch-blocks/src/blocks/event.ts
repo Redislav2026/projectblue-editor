@@ -82,6 +82,26 @@ Blockly.Blocks.event_whenflagclicked = {
   },
 }
 
+• Blockly.Blocks['event_whenstopclicked'] = {
+init: function () {
+this.jsonInit({
+"message0": "when %1 clicked",
+"args0": [
+{
+"type": "field_image",
+"src": Blockly.mainWorkspace.options.pathToMedia + "stop-all.svg", // or use text "stop sign"
+"width": 24,
+"height": 24,
+"alt": "stop sign"
+}
+],
+"category": Blockly.Categories.event,
+"extensions": ["colours_event", "shape_hat"]
+});
+}
+};
+
+
 Blockly.Blocks.event_whenthisspriteclicked = {
   /**
    * Block for when this sprite clicked.
